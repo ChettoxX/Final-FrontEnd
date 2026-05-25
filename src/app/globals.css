@@ -1,0 +1,260 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  line-height: 1.5;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background-color: #0f1117;
+  color: #94a3b8;
+}
+
+button {
+  color: inherit;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.Home {
+  min-height: 100vh;
+  padding: 2rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.Home h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: #cbd5e1;
+}
+
+.Home > button {
+  align-self: flex-start;
+  margin-bottom: 1rem;
+  padding: 0.5rem 0.75rem;
+  border: 2px solid #334155;
+  border-radius: 0.35rem;
+  background-color: #1e2533;
+}
+
+.Home > button:hover {
+  background-color: #2d3748;
+}
+
+.Home > p {
+  margin-top: 1rem;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #64748b;
+}
+
+.FilterComponent {
+  width: 100%;
+  max-width: 900px;
+  margin-bottom: 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.FilterComponent input {
+  flex: 1;
+  min-width: 220px;
+  padding: 0.5rem 0.75rem;
+  border: 2px solid #334155;
+  border-radius: 0.35rem;
+  background-color: #1e2533;
+  color: #94a3b8;
+  font-size: 1rem;
+  outline: none;
+}
+
+.FilterComponent input::placeholder {
+  color: #475569;
+}
+
+.FilterComponent input:focus {
+  border-color: #6366f1;
+}
+
+.FilterComponent button {
+  padding: 0.5rem 0.75rem;
+  border: 2px solid #334155;
+  border-radius: 0.35rem;
+  background-color: #1e2533;
+  transition: background-color 150ms ease;
+}
+
+.FilterComponent button:hover {
+  background-color: #2d3748;
+}
+
+.CharacterList {
+  width: 100%;
+  max-width: 900px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  flex-direction: column;
+  align-items: center;
+}
+
+.CharacterCard {
+  width: 170px;
+  min-height: 260px;
+  padding: 0.75rem;
+  border: 1px solid #1e2533;
+  border-radius: 0.5rem;
+  background-color: #161b27;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  justify-content: flex-start;
+  gap: 0.5rem;
+  transition:
+    transform 150ms ease,
+    box-shadow 150ms ease,
+    background-color 150ms ease;
+}
+
+.CharacterCard img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
+.CharacterCard h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #cbd5e1;
+}
+
+.CharacterCard p {
+  font-size: 0.9rem;
+  color: #64748b;
+}
+
+.CharacterDetail {
+  width: 100%;
+  max-width: 650px;
+  padding: 1rem;
+  border: 1px solid #1e2533;
+  border-radius: 0.5rem;
+  background-color: #161b27;
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  flex-direction: column;
+}
+
+.CharacterDetail img {
+  width: 220px;
+  border-radius: 0.5rem;
+}
+
+.CharacterDetail h2 {
+  font-size: 1.8rem;
+  margin-bottom: 0.75rem;
+  color: #cbd5e1;
+}
+
+.CharacterDetail p {
+  font-size: 1rem;
+  color: #64748b;
+}
+
+.Pagination {
+  margin-top: 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.Pagination button {
+  padding: 0.4rem 0.65rem;
+  border: 2px solid #334155;
+  border-radius: 0.35rem;
+  background-color: #1e2533;
+  transition: background-color 150ms ease;
+}
+
+.Pagination button:hover:not(:disabled) {
+  background-color: #2d3748;
+}
+
+.activePage {
+  background-color: #6366f1 !important;
+  color: #fff;
+  border-color: #6366f1 !important;
+}
+
+@media (max-width: 700px) {
+  .Home {
+    padding: 1.5rem 0.75rem;
+  }
+
+  .Home > button {
+    align-self: center;
+  }
+
+  .FilterComponent {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .FilterComponent input,
+  .FilterComponent button {
+    width: 100%;
+  }
+
+  .CharacterList {
+    gap: 0.75rem;
+  }
+
+  .CharacterCard {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .CharacterDetail {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .CharacterDetail img {
+    width: 100%;
+    max-width: 260px;
+  }
+}
